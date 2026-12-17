@@ -1,7 +1,12 @@
+import numpy as np
 from sklearn.datasets import load_breast_cancer
+from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, recall_score, f1_score
+
+def sigmoid(z):
+    return 1 / (1 + np.exp(-z))
 
 # Load and split data
 data = load_breast_cancer()

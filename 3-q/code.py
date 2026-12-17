@@ -44,7 +44,7 @@ custom_lr.fit(X_train_s, y_train)
 y_pred_custom = custom_lr.predict(X_test_s)
 
 # Library Implementation (penalty=None for pure comparison)
-lib_lr = LogisticRegression(penalty=None, max_iter=1000)
+lib_lr = LogisticRegression(alpha=0, max_iter=1000)
 lib_lr.fit(X_train_s, y_train)
 y_pred_lib = lib_lr.predict(X_test_s)
 
